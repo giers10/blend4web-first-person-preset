@@ -1,0 +1,30 @@
+[info]
+author = preast
+icon = 
+name = preset_firstperson
+title = preset_firstperson
+
+[paths]
+assets_dirs = projects/preset_firstperson/assets
+blend_dirs = projects/preset_firstperson/blender
+blender_exec = /home/giers/bin/blender/blender
+build_dir = projects/preset_firstperson/build
+deploy_dir = 
+
+[compile]
+apps = 
+css_ignore = 
+engine_type = copy
+ignore = 
+js_ignore = 
+optimization = simple
+use_physics = True
+
+[deploy]
+assets_path_dest = assets
+assets_path_prefix = assets
+ignore = 
+override = 
+
+[url_params]
+
