@@ -11,7 +11,8 @@ I created a project with the blend4web project manager (selecting "copy" :-)).
 I then changed the .blend-file so it has the following:  
 - A camera with "Eye"-movestyle with vertical rotation limits of 90° up and down
 - A transparent character-controller following the camera for physics like collision on layer 2
-- A rigid body cube you can push around
+- A rigid body cube you can push around  
+  
 I also changed the .js code so it has the following:
 - "fps_controls" instead of "camera_controls"  
 You don't necessarily need "camera_controls" any longer for simple first person control with WASD.  
